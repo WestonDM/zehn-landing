@@ -1,0 +1,966 @@
+@charset "UTF-8";
+/*
+
+Name: Zehn Academy Homepage
+URI: 
+Description: This site was developed by KAL Design for WA Chump and Sons. Copyright 2024.
+Author: Chris Weston
+
+*/
+
+/**************************************************
+
+
+General Page Rules
+
+
+**************************************************/
+
+html,
+body {
+	font-size: 16px;
+	font-family: source-sans-pro, sans-serif;
+	background-color: #ffffff;
+	margin: 0;
+}
+
+h1,
+h2,
+h3,
+h4,
+p,
+ul,
+ol,
+li,
+a {
+	line-height: 1.1;
+}
+
+h1,
+h2,
+h3,
+h4 {
+}
+
+h1,
+.h1 {
+	font-size: 4rem;
+}
+
+h2,
+.h2 {
+	font-size: 3.5rem;
+}
+
+h3,
+.h3 {
+	font-size: 2.875rem;
+}
+
+h4,
+.h4 {
+	font-size: 2.25rem;
+}
+
+p,
+ul,
+ol,
+li,
+a,
+.para,
+label,
+input,
+textarea {
+	font-size: 1.5rem;
+	font-family: quicksand, sans-serif;
+}
+
+.left_text {
+	text-align: left;
+}
+.center_text {
+	text-align: center;
+}
+.right_text {
+	text-align: right;
+}
+
+button {
+	border: none;
+	outline: none;
+	cursor: pointer;
+}
+
+/**************************************************
+
+
+Class Rules
+
+
+**************************************************/
+
+/******  Containers  ******/
+#root,
+body {
+	overflow-y: scroll; /* has to be scroll, not auto */
+	-webkit-overflow-scrolling: touch;
+}
+
+/*.App {
+	width: 100vw;
+	display: flex;
+	justify-content: center;
+}
+
+#app-body {
+	width: 100%;
+}*/
+
+.container {
+	padding: 4rem;
+	max-width: 1600px;
+	margin: auto;
+}
+
+.flex_container {
+	display: flex;
+	flex-wrap: wrap;
+}
+
+.rt_text_col > .flex_container {
+	flex-direction: row-reverse;
+}
+
+.lt_text_col > .flex_container {
+	flex-direction: row;
+}
+
+.col_25,
+.col_33,
+.col_40,
+.col_50,
+.col_60,
+.col_66,
+.col_75,
+.col_100 {
+	padding: 0 4rem;
+}
+
+.col_25 {
+	flex-basis: calc(25% - 8rem);
+}
+.col_33 {
+	flex-basis: calc(33% - 8rem);
+}
+.col_40 {
+	flex-basis: calc(33% - 8rem);
+}
+.col_50 {
+	flex-basis: calc(50% - 8rem);
+}
+.col_60 {
+	flex-basis: calc(60% - 8rem);
+}
+.col_66 {
+	flex-basis: calc(66% - 8rem);
+}
+.col_75 {
+	flex-basis: calc(75% - 8rem);
+}
+.col_100 {
+	flex-basis: calc(100% - 8rem);
+}
+
+/******  Visibility  ******/
+
+.hidden {
+	display: none;
+}
+
+.desk_only {
+	display: inherit !important;
+}
+
+.desktab_only {
+	display: inherit !important;
+}
+
+.desk_flex {
+	display: flex !important;
+}
+
+.desktab_flex {
+	display: flex !important;
+}
+
+.tab_only,
+.mobtab_only,
+.mob_only,
+.tab_flex,
+.mobtab_flex,
+.mob_flex {
+	display: none !important;
+}
+
+/******  Buttons  ******/
+
+.btn {
+	border-radius: 2em;
+	padding: 0.5em 2em;
+	color: #ffffff;
+	text-decoration: none;
+	font-weight: bold;
+	font-size: 1.5rem;
+}
+
+.blue_btn {
+	background-color: #26394d;
+}
+.orange_btn {
+	background-color: #f68d2e;
+}
+.green_btn {
+	background-color: #008578;
+	color: #fff;
+}
+.lt_green_btn {
+	background-color: #dbf0ed;
+	border: solid 3px #008578;
+	color: #26394d;
+}
+
+.cta {
+	padding: 0.5rem 4rem;
+	display: flex;
+	align-items: center;
+	justify-content: space-between;
+}
+
+/******  BG Colors  ******/
+
+.tan_grad_bg {
+	background: rgb(255, 255, 255);
+	background: linear-gradient(0deg, rgba(243, 233, 226, 1) 50%, rgba(255, 255, 255, 1) 100%);
+}
+
+.tan_bg {
+	background-color: #f3e9e2;
+}
+
+.orange_bg {
+	background-color: #f68d2e;
+}
+
+.dk_blue_bg {
+	background-color: #26394d;
+}
+
+/****** Text Colors ******/
+
+.whiteTxt {
+	color: #ffffff;
+}
+
+.blueTxt {
+	color: #26394d;
+}
+
+.greenTxt {
+	color: #008578;
+}
+
+/****** Text ******/
+
+.fineprint {
+	font-size: 1rem;
+}
+
+.quick {
+	font-family: quicksand, sans-serif;
+}
+
+.slick-dots li button:before {
+	position: absolute;
+	top: 0;
+	left: 0;
+	content: "•";
+	width: 20px;
+	height: 20px;
+	font-family: "slick";
+	font-size: 12px;
+	line-height: 20px;
+	text-align: center;
+	color: #008578 !important;
+	opacity: 0.25;
+	-webkit-font-smoothing: antialiased;
+	-moz-osx-font-smoothing: grayscale;
+}
+
+/********************* HEADER *********************/
+
+header {
+	background: rgb(255, 255, 255);
+	background: linear-gradient(0deg, rgba(255, 255, 255, 1) 0%, rgba(243, 233, 226, 1) 100%);
+	padding: 1rem;
+}
+
+header .header_cont {
+	max-width: 1500px;
+	margin: auto;
+}
+
+header nav {
+	display: flex;
+	justify-content: space-between;
+	flex-wrap: wrap;
+}
+header nav ul {
+	display: flex;
+	list-style-type: none;
+	gap: 1rem;
+	padding-left: 0;
+}
+
+header nav a {
+	color: #fff;
+	text-decoration: none;
+}
+
+/********************* BANNER *********************/
+
+#home-banner {
+	line-height: 1.1;
+	display: flex;
+	height: 420px;
+	align-items: center;
+}
+
+#home-banner #home-HL {
+	flex-basis: 40%;
+	padding-right: 2em;
+}
+
+/*#home-banner #home-HL h1 {
+	font-size: 4em;
+}*/
+
+#scrolling-list-grp {
+	flex-basis: 60%;
+	padding-left: 2em;
+	position: relative;
+	vertical-align: middle;
+	height: 75%;
+	overflow: hidden;
+	align-self: end;
+}
+
+#scrolling-list-grp .list_overlay {
+	position: absolute;
+	width: 100%;
+	height: 100%;
+	background: rgb(255, 255, 255);
+	background: linear-gradient(0deg, rgba(255, 255, 255, 1) 0%, rgba(255, 255, 255, 0) 45%, rgba(255, 255, 255, 0) 55%, rgba(255, 255, 255, 1) 100%);
+
+	z-index: 1;
+}
+
+.scrolling_list_container {
+	overflow: hidden;
+	height: 100%;
+}
+
+.scrolling_list_container ul.scrolling_list {
+	animation: slide 10s linear infinite;
+	padding-left: 0;
+	margin: 0;
+}
+
+.scrolling_list_container ul.scrolling_list li {
+	list-style: none;
+	font-size: 2em;
+	font-family: quicksand, sans-serif;
+	font-weight: bold;
+	padding-bottom: 0.5em;
+	line-height: 1.5;
+}
+
+@keyframes slide {
+	0% {
+		transform: translateY(0);
+	}
+	100% {
+		transform: translateY(-100%);
+	}
+}
+
+/********************* MOuntains *********************/
+.mountain_range {
+	width: 100vw;
+	height: 33vw;
+	overflow: hidden;
+	margin-top: 0em;
+	position: relative;
+	padding-top: 166px;
+}
+
+#mountain-cont .mountain_range {
+	background: rgb(255, 255, 255);
+	background: linear-gradient(0deg, rgba(243, 233, 226, 1) 16vw, rgba(255, 255, 255, 1) 100%);
+	/*background: linear-gradient(0deg, rgba(255, 0, 0, 1) 16vw, rgba(255, 255, 255, 1) 100%);*/
+}
+.mountain_range img.mtns {
+	width: 100vw;
+	height: auto;
+}
+
+.mountain_range img#hiker {
+	position: absolute;
+	bottom: 23.5vw;
+	left: 10vw;
+	/*width: 3.25vw;
+	height: auto;*/
+	width: auto;
+	height: 166px;
+
+}
+
+/********************* POWER OF 3 *********************/
+
+div#power-tab-cont {
+	display: flex;
+	flex-wrap: wrap;
+	padding: 0 4rem;
+	margin-top: -8rem;
+	overflow: visible;
+	z-index: 10;
+	position: relative;
+}
+
+#power-HL-col {
+	flex-basis: calc(30% - 2rem);
+	margin-top: 8rem;
+	padding: 0 2rem 0 0;
+}
+
+#power-tab-col {
+	flex-basis: calc(70% - 4rem);
+	display: flex;
+	justify-content: space-between;
+	align-items: end;
+	vertical-align: baseline;
+	padding: 0 0 0 2rem;
+}
+
+.power_tabs {
+	width: 33%;
+	max-width: 300px;
+	vertical-align: baseline;
+}
+
+.power_tabs:nth-child(2),
+.power_tabs:nth-child(5),
+.power_tabs:nth-child(8) {
+	padding: 0 1rem;
+}
+	.power_tabs img{
+		width: 100%;
+	}
+/********************* BRAINRISE *********************/
+#brainrise-cont {
+	padding-top: 4rem;
+	padding-bottom: 4rem;
+}
+
+#brain-grp {
+	border-radius: 6rem;
+	overflow: hidden;
+}
+#brainrise {
+	position: relative;
+	display: flex;
+	flex-wrap: wrap;
+	padding: 6rem 4rem 6rem;
+}
+
+#brainrise #brain-hl-cont {
+	flex-basis: calc(60% - 4rem);
+	padding-right: 4rem;
+	margin-top: -6rem;
+	vertical-align: middle;
+	position: relative;
+	z-index: auto;
+	align-self: flex-start;
+}
+
+#brainrise #brain-hl-cont p.para.right_text {
+	margin-top: -1.5rem;
+}
+
+#brainrise #brain-img-cont {
+	flex-basis: calc(40% - 1rem);
+	position: relative;
+	padding-top: 6%;
+	align-self: end;
+}
+
+#brainrise #brain-img {
+	/*position: absolute;
+	left: 50%;
+	top: 18%;*/
+	z-index: 0;
+	width: 100%;
+}
+
+#brainrise #hills-img {
+	/* position: relative; */
+	z-index: 100;
+	position: absolute;
+	bottom: 0;
+	left: 0;
+	width: 100%;
+}
+
+/********************* VIDEO SECTION *********************/
+
+.vid_col {
+	position: relative;
+}
+
+video {
+	width: 100%;
+	background: transparent;
+	border: none;
+}
+
+.vim_player {
+	/* width: 100vw;
+	height: 56.25vw;
+	max-width: 100%;
+	max-height: 100%; */
+	width: 100%;
+	height: 100%;
+}
+
+.fullvid .vid_col {
+}
+
+/********************* PROS SECTION *********************/
+
+#forpros-cont .pro_img {
+	flex-basis: 33%;
+}
+
+#forpros-cont .pro_img:nth-child(2) {
+}
+
+#forpros-cont .pro_img img {
+	width: auto;
+	max-width: calc(100% - 2rem);
+	padding: 0 2rem;
+}
+div#blue-pros {
+	border-radius: 50px;
+	overflow: hidden;
+}
+
+/********************* COURSE SLIDER *********************/
+#course-slider-cont .slick-slider {
+	height: 620px; /* Set your desired slider height */
+	overflow: hidden; /* Prevent content overflow */
+}
+
+#course-slider-cont .slick-slide {
+	margin: 0 1rem;
+}
+
+#course-slider-cont .slick-slider img {
+	width: 100%;
+	height: auto; /* 50% of the viewport height */
+	object-fit: cover;
+	cursor: pointer;
+}
+
+#course-slider-cont .slick-list {
+	height: auto !important; /* Override any inline height styles */
+}
+
+#course-slider-cont .slick-dots {
+	position: absolute;
+	bottom: 0px;
+	list-style: none;
+	display: block;
+	text-align: center;
+	padding: 0;
+	margin: 0 20px;
+	width: 100%;
+}
+
+/********************* COMPANIES SECTION *********************/
+
+#companies-cont {
+	align-items: flex-start;
+}
+
+#companies-cont #companies-hl {
+	flex-basis: content;
+}
+
+#companies-cont #companies-list {
+	flex: 1;
+}
+#companies-cont #companies-list ul {
+	display: flex;
+	list-style: none;
+	justify-content: space-between;
+	align-items: center;
+	text-align: center;
+}
+#companies-cont #companies-list ul li {
+	flex-basis: 33%;
+}
+#companies-cont #companies-list ul li:nth-child(2) {
+	border-left: solid;
+	border-right: solid;
+	border-width: 2px;
+	border-color: #000;
+}
+#companies-cont #companies-list ul li img {
+	text-align: center;
+	margin: auto;
+	padding: 0 0.5em;
+}
+
+/********************* TESTIMONIAL SECTION *********************/
+#client-slider .slick-slide {
+}
+
+#client-slider .slick-slide .slide_cont {
+	display: flex;
+	align-items: center;
+}
+
+#client-slider img {
+	width: 100%;
+	height: 50vh; /* 50% of the viewport height */
+	object-fit: cover;
+	padding-right: 2rem;
+	flex-basis: 40%;
+	max-width: 398px !important;
+	max-height: 398px !important;
+}
+
+#client-slider .slide_text {
+	flex: 1;
+	padding: 0 10rem;
+}
+
+/********************* FOOTER *********************/
+
+footer {
+	background: rgb(255, 255, 255);
+	background: linear-gradient(0deg, rgba(255, 255, 255, 1) 0%, rgba(243, 233, 226, 1) 100%);
+	padding: 1rem;
+	position: relative;
+}
+
+footer .footer_cont {
+	max-width: 1500px;
+	margin: auto;
+	text-align: center;
+	display: flex;
+	justify-content: center;
+	padding: 2rem 4rem;
+}
+
+footer .footer_cont img {
+	position: absolute;
+	right: 2%;
+}
+
+/********************* CONTACT MODAL *********************/
+
+.modal_overlay {
+	width: 100vw;
+	height: 100vh;
+	position: fixed;
+	top: 0;
+	left: 0;
+	background-color: rgba(0, 0, 0, 0.75); /* Semi-transparent background */
+	backdrop-filter: blur(10px); /* Apply blur to the background */
+	-webkit-backdrop-filter: blur(10px); /* Safari support */
+	/* border: 1px solid rgba(0, 0, 0, 0.5); Optional for a frosted glass effect */
+	z-index: 1000000;
+	color: #fff;
+	text-align: left;
+}
+
+#contact-cont {
+	max-width: 900px;
+	position: relative;
+}
+
+.btn_closer {
+	padding: 0.5em;
+	color: #ffffff;
+	text-decoration: none;
+	font-weight: bold;
+	font-size: 1.5rem;
+	outline: none;
+	background-color: transparent;
+	position: absolute;
+	right: 0;
+	top: 0;
+}
+
+#contact .form_row {
+	display: flex;
+	flex-wrap: wrap;
+}
+
+#contact .label_group {
+	flex-basis: calc(50% - 2rem);
+	padding: 1rem 2rem 0rem 0;
+}
+
+#contact .form-group {
+	padding-top: 1rem;
+}
+
+#contact textarea,
+#contact input {
+	font-size: 1.5rem;
+	margin-top: 1rem;
+	border: 3px solid #a0d1ca;
+	padding: 0.5rem;
+	box-sizing: border-box;
+}
+
+#contact input[type="text"],
+#contact input[type="email"] {
+	width: 100%;
+	border-radius: 50px;
+}
+
+#contact .radio-group {
+	display: flex;
+	width: calc(100% - 2rem);
+	/*background-color: yellowgreen;*/
+}
+
+#contact .radio-group label {
+	flex-basis: 20%;
+}
+
+#contact textarea {
+	width: calc(100% - 2rem);
+	min-height: 4rem;
+}
+
+/**************************************************
+
+
+	Media Queries
+
+
+**************************************************/
+
+/********************* LARGE TABLET *********************/
+
+@media (max-width: 1080px) {
+
+	
+		h1,
+	.h1 {
+		font-size: 2.875rem;
+	}
+
+	h2,
+	.h2 {
+		font-size: 2rem;
+	}
+
+	h3,
+	.h3 {
+		font-size: 1.5rem;
+	}
+
+	h4,
+	.h4 {
+		font-size: 1.5rem;
+	}
+
+	p,
+	ul,
+	ol,
+	li,
+	a,
+	.para,
+	label,
+	input,
+	textarea {
+		font-size: 1rem;
+		font-family: quicksand, sans-serif;
+	}
+
+	.desk_only,
+	.desk_flex,
+	.mob_flex,
+	.mob_only {
+		display: none !important;
+	}
+
+	.desktab_only,
+	.tab_only {
+		display: inherit !important;
+	}
+
+	.desktab_flex,
+	.tab_flex {
+		display: flex !important;
+	}
+	.mobtab_only {
+		display: block !important;
+	}
+	.mobtab_flex {
+		display: flex !important;
+	}
+	.mountain_range {
+		width: 100vw;
+		height: calc(33vw);
+		padding-top: 124px;
+	}
+
+	.mountain_range img#hiker {
+		/*width: 62px;*/
+		height: 124px;
+	}
+}
+
+/********************* TABLET *********************/
+
+@media (max-width: 820px) {
+
+}
+
+/********************* Tablet/MOBILE *********************/
+
+@media (max-width: 600px) {
+	.desk_only,
+	.tab_only,
+	.desktab_only,
+	.desk_flex,
+	.tab_flex,
+	.desktab_flex {
+		display: none !important;
+	}
+
+	.mob_only {
+		display: inherit !important;
+	}
+
+	.mob_flex {
+		display: flex !important;
+	}
+
+	h1,
+	.h1 {
+		font-size: 2.875rem;
+	}
+
+	h2,
+	.h2 {
+		font-size: 2rem;
+	}
+
+	h3,
+	.h3 {
+		font-size: 1.5rem;
+	}
+
+	h4,
+	.h4 {
+		font-size: 1.5rem;
+	}
+
+	p,
+	ul,
+	ol,
+	li,
+	a,
+	.para,
+	label,
+	input,
+	textarea {
+		font-size: 1rem;
+		font-family: quicksand, sans-serif;
+	}
+
+	.btn {
+		font-size: 1rem;
+	}
+
+	.container {
+		padding: 2rem;
+	}
+
+	.logo img {
+		max-width: 112px;
+	}
+
+	header nav {
+		display: flex;
+		text-align: center;
+		justify-content: center;
+	}
+
+	header nav ul {
+		display: block;
+		flex-basis: 100%;
+		padding-top: 1rem;
+	}
+
+	#scrolling-list-grp {
+		display: none;
+	}
+
+	header nav ul li {
+		margin-bottom: 2rem;
+	}
+	
+	#home-banner #home-HL {
+    flex-basis: 100%;
+    padding-right: 0em;
+}
+	
+	.mountain_range {
+		padding-top: 86px;
+	}
+
+	.mountain_range img#hiker {
+		height: 86px;
+	}
+	
+	div#power-tab-cont {
+		padding: 2rem 2rem 0;
+		margin-top: 0rem;
+		overflow: visible;
+		position: relative;
+	}
+	#power-HL-col {
+		flex-basis: calc(100% - 2rem);
+		margin-top: 0rem;
+		padding: 0 2rem 0 0;
+	}
+	#power-tab-col {
+		flex-basis: calc(100%);
+		padding: 0;
+	}
+	.power_tabs {
+		width: 33%;
+		max-width: none;
+		vertical-align: baseline;
+	}
+	.power_tabs img{
+		width: 100%;
+	}
+}
