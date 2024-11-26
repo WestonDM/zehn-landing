@@ -702,7 +702,7 @@ div#blue-pros {
 
 /********************* FOOTER *********************/
 
-#footer-mountain-cont{
+#footer-mountain-cont {
 	padding-top: 0;
 }
 
@@ -1007,7 +1007,6 @@ footer .footer_cont img {
 		text-align: center;
 	}
 
-	
 	.container {
 		padding: 2rem;
 	}
@@ -1114,8 +1113,7 @@ footer .footer_cont img {
 	#custom-vid.sub_vid .vid_text {
 		text-align: left;
 	}
-	
-	
+
 	#course-slider-cont .slick-slider {
 		height: 100%;
 	}
@@ -1135,33 +1133,31 @@ footer .footer_cont img {
 		padding: 0 0 4rem 0;
 	}
 
-
-	#client-slider .slick-slide .slide_cont{
+	#client-slider .slick-slide .slide_cont {
 		display: block;
-		
 	}
-	
+
 	#client-slider img {
-    width: auto;
-    height: auto;
-    max-width: 100px !important;
-    max-height: 100px !important;
-}
+		width: auto;
+		height: auto;
+		max-width: 100px !important;
+		max-height: 100px !important;
+	}
 
 	#client-slider .slide_text {
-    flex: 1;
-    padding: 0 0rem;
-}
-	
+		flex: 1;
+		padding: 0 0rem;
+	}
+
 	footer .footer_cont {
-    display: block;
-    padding: 2rem 4rem;
-}
-	
+		display: block;
+		padding: 2rem 4rem;
+	}
+
 	footer .footer_cont img {
-    position: inherit;
-}
-	
+		position: inherit;
+	}
+
 	#contact .label_group {
 		flex-basis: calc(100% - 0rem);
 		padding: 1rem 0 0;
