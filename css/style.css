@@ -296,6 +296,10 @@ body {
 	-moz-osx-font-smoothing: grayscale;
 }
 
+.slick-prev:before,
+.slick-next:before {
+	display: none;
+}
 /********************* HEADER *********************/
 
 header {
@@ -349,7 +353,7 @@ header nav a {
 	padding-left: 2em;
 	position: relative;
 	vertical-align: middle;
-	height: 75%;
+	height: 90%;
 	overflow: hidden;
 	align-self: end;
 }
@@ -377,10 +381,10 @@ header nav a {
 
 .scrolling_list_container ul.scrolling_list li {
 	list-style: none;
-	font-size: 2em;
+	font-size: 2rem;
 	font-family: quicksand, sans-serif;
 	font-weight: bold;
-	padding-bottom: 0.5em;
+	padding-bottom: 0.5rem;
 	line-height: 1.5;
 }
 
@@ -391,8 +395,36 @@ header nav a {
 	100% {
 		transform: translateY(-100%);
 	}
+	
+	
+
 }
 
+.list_circle {
+    position: absolute;
+    width: 100%;
+    border: 6px solid #008578;
+    height: 8rem;
+    top: calc(50% - 6px);
+    border-radius: 8rem 0 0 8rem;
+	z-index: 10;
+}
+
+#header-slider p{
+	font-size: 2rem;
+		font-family: quicksand, sans-serif;
+	font-weight: bold;
+	padding-bottom: 0.5rem;
+	padding-left: 2rem;
+	line-height: 1.5;
+}
+
+#header-slider .slick-slide{
+	height: 10.5rem;
+	display: flex;
+	align-items: center;
+	
+}
 /********************* MOuntains *********************/
 .mountain_range {
 	width: 100vw;
@@ -605,6 +637,7 @@ div#blue-pros {
 }
 
 /********************* COURSE SLIDER *********************/
+
 #course-slider-cont .slick-slider {
 	height: auto; /* Set your desired slider height */
 	overflow: hidden; /* Prevent content overflow */
@@ -644,6 +677,7 @@ div#blue-pros {
 
 #companies-cont {
 	align-items: flex-start;
+	padding-top: 0;
 }
 
 #companies-cont #companies-hl {
@@ -824,7 +858,7 @@ footer .footer_cont img {
 @media (max-width: 1080px) {
 	h1,
 	.h1 {
-		font-size: 2.875rem;
+		font-size: 2.5rem;
 	}
 
 	h2,
@@ -853,6 +887,10 @@ footer .footer_cont img {
 	textarea {
 		font-size: 1rem;
 		font-family: quicksand, sans-serif;
+	}
+
+	.container {
+		padding: 4rem 2rem;
 	}
 
 	.btn {
@@ -884,7 +922,14 @@ footer .footer_cont img {
 	#home-banner {
 		height: 230px;
 	}
-	.scrolling_list_container ul.scrolling_list li {
+
+	#home-banner #home-HL {
+		flex-basis: 50%;
+		padding-right: 2em;
+	}
+
+	.scrolling_list_container ul.scrolling_list li,
+	#header-slider p{
 		font-size: 1.5rem;
 	}
 
@@ -937,6 +982,30 @@ footer .footer_cont img {
 		width: auto;
 		max-width: calc(100% - 0rem);
 		padding: 1rem 0;
+	}
+
+	#companies-cont #companies-hl {
+		flex-basis: 100%;
+	}
+	#companies-cont #companies-list {
+		flex: auto;
+	}
+	#companies-cont #companies-list ul {
+		padding-left: 0;
+	}
+	#companies-cont #companies-list ul li {
+		flex-basis: auto;
+	}
+	#companies-cont #companies-list ul li img {
+		padding: 0 1rem;
+	}
+
+	#client-slider img {
+		max-width: 200px !important;
+		max-height: 200px !important;
+	}
+	#client-slider .slide_text {
+		padding: 0 2rem;
 	}
 }
 
