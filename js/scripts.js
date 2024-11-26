@@ -10,14 +10,14 @@ $(document).ready(function () {
 		autoplaySpeed: 3000,
 		responsive: [
 			{
-				breakpoint: 1080, // Breakpoint for screens <= 1024px
+				breakpoint: 1024, // Breakpoint for screens <= 1024px
 				settings: {
 					slidesToShow: 2,
 					slidesToScroll: 1,
 				},
 			},
 			{
-				breakpoint: 600, // Breakpoint for screens <= 600px
+				breakpoint: 720, // Breakpoint for screens <= 600px
 				settings: {
 					slidesToShow: 1,
 					slidesToScroll: 1,
@@ -36,14 +36,14 @@ $(document).ready(function () {
 		autoplaySpeed: 10000,
 		responsive: [
 			{
-				breakpoint: 1080, // Breakpoint for screens <= 1024px
+				breakpoint: 1024, // Breakpoint for screens <= 1024px
 				settings: {
 					slidesToShow: 1,
 					slidesToScroll: 1,
 				},
 			},
 			{
-				breakpoint: 600, // Breakpoint for screens <= 600px
+				breakpoint: 720, // Breakpoint for screens <= 600px
 				settings: {
 					slidesToShow: 1,
 					slidesToScroll: 1,
@@ -63,6 +63,22 @@ $(document).ready(function () {
 		autoplay: true, // Optional: Enable autoplay
 		autoplaySpeed: 4000, // Optional: Set autoplay speed (in milliseconds)
 		infinite: true,
+		responsive: [
+			{
+				breakpoint: 1024, // Breakpoint for screens <= 1024px
+				settings: {
+					slidesToShow: 1,
+					slidesToScroll: 1,
+				},
+			},
+			{
+				breakpoint: 720, // Breakpoint for screens <= 600px
+				settings: {
+					slidesToShow: 1,
+					slidesToScroll: 1,
+				},
+			},
+		],
 	});
 });
 
