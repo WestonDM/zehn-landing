@@ -474,7 +474,7 @@ div#power-tab-cont {
 	padding: 0 2rem 0 0;
 }
 
-#power-tab-col {
+.tab_cols {
 	flex-basis: calc(70% - 4rem);
 	display: flex;
 	justify-content: space-between;
@@ -497,6 +497,8 @@ div#power-tab-cont {
 .power_tabs img {
 	width: 100%;
 }
+
+
 /********************* BRAINRISE *********************/
 #brainrise-cont {
 	padding-top: 4rem;
@@ -1134,7 +1136,7 @@ footer .footer_cont img {
 		margin-top: 0rem;
 		padding: 0 2rem 0 0;
 	}
-	#power-tab-col {
+	.tab_cols {
 		flex-basis: calc(100%);
 		padding: 0;
 	}

@@ -109,18 +109,40 @@
 					<p>Our content is uniquely crafted through multi-sensory experiences that increase knowledge retention for all learning types.</p>
 					<p>&nbsp;</p>
 				</div>
-				<div class="power_col" id="power-tab-col">
-					<div class="power_tabs desk_flex"><img src="assets/images/visual_tab@2x.png" alt="Visual" id="vis-tab" class="" /></div>
-					<div class="power_tabs desk_flex"><img src="assets/images/auditory_tab@2x.png" alt="Auditory" id="aud-tab" class="" /></div>
-					<div class="power_tabs desk_flex"><img src="assets/images/kinesthetic_tab@2x.png" alt="Kinesthetic" id="kin-tab" class="" /></div>
+				<div class="power_col tab_cols desk_flex" id="power-tab-col-desk">
+					<div class="power_tabs ">
+						<img src="assets/images/visual_tab@2x.png" alt="Visual" id="vis-tab" class="anim_tab" />
+					</div>
+					<div class="power_tabs">
+						<img src="assets/images/auditory_tab@2x.png" alt="Auditory" id="aud-tab" class="anim_tab" />
+					</div>
+					<div class="power_tabs">
+						<img src="assets/images/kinesthetic_tab@2x.png" alt="Kinesthetic" id="kin-tab" class="anim_tab" />
+					</div>
 
-					<div class="power_tabs tab_flex"><img src="assets/images/visual_tab_tab@2x.png" alt="Visual" id="vis-tab-tab" class=" " /></div>
-					<div class="power_tabs tab_flex"><img src="assets/images/auditory_tab_tab@2x.png" alt="Auditory" id="aud-tab-tab" class=" " /></div>
-					<div class="power_tabs tab_flex"><img src="assets/images/kinesthetic_tab_tab@2x.png" alt="Kinesthetic" id="kin-tab-tab" class=" " /></div>
+				</div>
+				<div class="power_col tab_cols tab_flex" id="power-tab-col-tab">
+					<div class="power_tabs ">
+						<img src="assets/images/visual_tab_tab@2x.png" alt="Visual" id="vis-tab-tab" class="anim_tab" />
+					</div>
+					<div class="power_tabs">
+						<img src="assets/images/auditory_tab_tab@2x.png" alt="Auditory" id="aud-tab-tab" class="anim_tab" />
+					</div>
+					<div class="power_tabs">
+						<img src="assets/images/kinesthetic_tab_tab@2x.png" alt="Kinesthetic" id="kin-tab-tab" class="anim_tab" />
+					</div>
+				</div>
+				<div class="power_col tab_cols mob_flex" id="power-tab-col-mob">
 
-					<div class="power_tabs mob_flex"><img src="assets/images/visual_tab_mob.png" alt="Visual" id="vis-tab-mob" class=" " /></div>
-					<div class="power_tabs mob_flex"><img src="assets/images/auditory_tab_mob.png" alt="Auditory" id="aud-tab-mob" class=" " /></div>
-					<div class="power_tabs mob_flex"><img src="assets/images/kinesthetic_tab_mob.png" alt="Kinesthetic" id="kin-tab-mob" class=" " /></div>
+					<div class="power_tabs">
+						<img src="assets/images/visual_tab_mob.png" alt="Visual" id="vis-tab-mob" class="anim_tab" />
+					</div>
+					<div class="power_tabs">
+						<img src="assets/images/auditory_tab_mob.png" alt="Auditory" id="aud-tab-mob" class="anim_tab" />
+					</div>
+					<div class="power_tabs">
+						<img src="assets/images/kinesthetic_tab_mob.png" alt="Kinesthetic" id="kin-tab-mob" class="anim_tab" />
+					</div>
 				</div>
 			</div>
 		</div>
@@ -416,6 +438,27 @@
 		<script src="https://code.jquery.com/jquery-3.6.0.min.js"></script>
 		<!-- Slick JS -->
 		<script src="https://cdn.jsdelivr.net/jquery.slick/1.6.0/slick.min.js"></script>
+
+		<script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.2/gsap.min.js"></script>
+		<script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.2/ScrollTrigger.min.js"></script>
+
 		<script src="js/scripts.js"></script>
+		<script>
+			document.addEventListener("DOMContentLoaded", function () {
+				gsap.registerPlugin(ScrollTrigger);
+
+				gsap.from(".power_tabs img", {
+					scrollTrigger: {
+						trigger: ".power_tabs", // Watches this container
+						start: "top 80%", // Trigger animation when .power_tabs reaches 80% of the viewport
+						toggleActions: "play none none none", // Play animation when triggered
+					},
+					y: 50, // Move up by 50px
+					opacity: 0, // Start fully transparent
+					duration: 1, // Animation duration
+					stagger: 0.3, // Add delay between each element for a cascading effect
+				});
+			});
+		</script>
 	</body>
 </html>
