@@ -98,6 +98,7 @@
 			<div class="mountain_range" id="mountain-cont">
 				<img src="assets/images/mountains@2x.png" alt="Mountain Range" class="mtns desktab_only" id="mtns-top" />
 				<img src="assets/images/mountains_mobile@2x.png" alt="Mountain Range" class="mtns mob_only" id="mtns-top-mob" />
+				<div id="hiker-trig"></div>
 				<img src="assets/images/hiker.svg" alt="hiker" id="hiker" />
 			</div>
 		</div>
@@ -110,7 +111,7 @@
 					<p>&nbsp;</p>
 				</div>
 				<div class="power_col tab_cols desk_flex" id="power-tab-col-desk">
-					<div class="power_tabs ">
+					<div class="power_tabs">
 						<img src="assets/images/visual_tab@2x.png" alt="Visual" id="vis-tab" class="anim_tab" />
 					</div>
 					<div class="power_tabs">
@@ -119,10 +120,9 @@
 					<div class="power_tabs">
 						<img src="assets/images/kinesthetic_tab@2x.png" alt="Kinesthetic" id="kin-tab" class="anim_tab" />
 					</div>
-
 				</div>
 				<div class="power_col tab_cols tab_flex" id="power-tab-col-tab">
-					<div class="power_tabs ">
+					<div class="power_tabs">
 						<img src="assets/images/visual_tab_tab@2x.png" alt="Visual" id="vis-tab-tab" class="anim_tab" />
 					</div>
 					<div class="power_tabs">
@@ -133,7 +133,6 @@
 					</div>
 				</div>
 				<div class="power_col tab_cols mob_flex" id="power-tab-col-mob">
-
 					<div class="power_tabs">
 						<img src="assets/images/visual_tab_mob.png" alt="Visual" id="vis-tab-mob" class="anim_tab" />
 					</div>
@@ -228,24 +227,26 @@
 		<div class="container">
 			<div class="dk_blue_bg container" id="blue-pros">
 				<h2 class="whiteTxt">Zehn is Built For All Professionals</h2>
-				<div class="flex_container" id="forpros-cont">
+				<div class="flex_container forpros_cont mobtab_flex" id="forpros-mob">
 					<div class="pro_img">
-						<img src="assets/images/jr_pro_mob_2x.png" alt="Junior Professionals" class="mobtab_only" />
+						<img src="assets/images/jr_pro_mob_2x.png" alt="Junior Professionals" class="" />
 					</div>
 					<div class="pro_img">
-						<img src="assets/images/mgr_pro_mob_2x.png" alt="Managers and Directors" class="mobtab_only" />
+						<img src="assets/images/mgr_pro_mob_2x.png" alt="Managers and Directors" class="" />
 					</div>
 					<div class="pro_img">
-						<img src="assets/images/exec_pro_mob_2x.png" alt="C-Suite and Executives" class="mobtab_only" />
+						<img src="assets/images/exec_pro_mob_2x.png" alt="C-Suite and Executives" class="" />
+					</div>
+				</div>
+				<div class="flex_container forpros_cont desk_flex" id="forpros-desk">
+					<div class="pro_img">
+						<img src="assets/images/jr_pro.png" alt="Junior Professionals" class="" />
 					</div>
 					<div class="pro_img">
-						<img src="assets/images/jr_pro.png" alt="Junior Professionals" class="desk_only" />
+						<img src="assets/images/mgr_pro.png" alt="Managers and Directors" class="" />
 					</div>
 					<div class="pro_img">
-						<img src="assets/images/mgr_pro.png" alt="Managers and Directors" class="desk_only" />
-					</div>
-					<div class="pro_img">
-						<img src="assets/images/exec_pro.png" alt="C-Suite and Executives" class="desk_only" />
+						<img src="assets/images/exec_pro.png" alt="C-Suite and Executives" class="" />
 					</div>
 				</div>
 			</div>
@@ -443,22 +444,6 @@
 		<script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.2/ScrollTrigger.min.js"></script>
 
 		<script src="js/scripts.js"></script>
-		<script>
-			document.addEventListener("DOMContentLoaded", function () {
-				gsap.registerPlugin(ScrollTrigger);
-
-				gsap.from(".power_tabs img", {
-					scrollTrigger: {
-						trigger: ".power_tabs", // Watches this container
-						start: "top 80%", // Trigger animation when .power_tabs reaches 80% of the viewport
-						toggleActions: "play none none none", // Play animation when triggered
-					},
-					y: 50, // Move up by 50px
-					opacity: 0, // Start fully transparent
-					duration: 1, // Animation duration
-					stagger: 0.3, // Add delay between each element for a cascading effect
-				});
-			});
-		</script>
+		<script src="js/anim.js"></script>
 	</body>
 </html>

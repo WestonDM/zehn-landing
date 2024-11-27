@@ -456,6 +456,16 @@ header nav a {
 	height: 166px;
 }
 
+div#hiker-trig {
+    width: 1px;
+    height: 1px;
+    background-color: transparent;
+    position: absolute;
+    display: block;
+    left: 0;
+    top: 25%;
+}
+
 /********************* POWER OF 3 *********************/
 
 div#power-tab-cont {
@@ -496,6 +506,7 @@ div#power-tab-cont {
 }
 .power_tabs img {
 	width: 100%;
+	vertical-align: bottom;
 }
 
 
@@ -622,14 +633,14 @@ video {
 
 /********************* PROS SECTION *********************/
 
-#forpros-cont .pro_img {
+.forpros_cont .pro_img {
 	flex-basis: 33%;
 }
 
-#forpros-cont .pro_img:nth-child(2) {
+.forpros_cont .pro_img:nth-child(2) {
 }
 
-#forpros-cont .pro_img img {
+.forpros_cont .pro_img img {
 	width: auto;
 	max-width: calc(100% - 2rem);
 	padding: 0 2rem;
@@ -978,10 +989,10 @@ footer .footer_cont img {
 		flex-basis: 50%;
 	}
 
-	#forpros-cont .pro_img {
+	.forpros_cont .pro_img {
 		flex-basis: 100%;
 	}
-	#forpros-cont .pro_img img {
+	.forpros_cont .pro_img img {
 		width: auto;
 		max-width: calc(100% - 0rem);
 		padding: 1rem 0;
