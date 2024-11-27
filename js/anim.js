@@ -1,10 +1,8 @@
 document.addEventListener("DOMContentLoaded", function () {
 	gsap.registerPlugin(ScrollTrigger);
 
-	
 	/******  POWER TABS ANIM  ******/
-	
-	
+
 	gsap.from(".anim_tab", {
 		scrollTrigger: {
 			trigger: "#power-tab-col-desk",
@@ -36,10 +34,8 @@ document.addEventListener("DOMContentLoaded", function () {
 		stagger: 0.5,
 	});
 
-	
 	/******  BRAINRISE ANIM  ******/
-	
-	
+
 	gsap.from(".anim_tab_mob", {
 		scrollTrigger: {
 			trigger: ".anim_tab_mob",
@@ -56,10 +52,8 @@ document.addEventListener("DOMContentLoaded", function () {
 		stagger: 0.5,
 	});
 
-	
 	/******  HIKER ANIM  ******/
-	
-	
+
 	gsap.from("#hiker", {
 		scrollTrigger: {
 			trigger: "#hiker-trig",
@@ -90,10 +84,8 @@ document.addEventListener("DOMContentLoaded", function () {
 		ease: "power3.out",
 	});
 
-	
 	/******  PRO PICS ANIM  ******/
-	
-	
+
 	gsap.from(".pro_pic", {
 		scrollTrigger: {
 			trigger: "#blue-pros",

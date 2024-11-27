@@ -457,13 +457,13 @@ header nav a {
 }
 
 div#hiker-trig {
-    width: 1px;
-    height: 1px;
-    background-color: transparent;
-    position: absolute;
-    display: block;
-    left: 0;
-    top: 25%;
+	width: 1px;
+	height: 1px;
+	background-color: transparent;
+	position: absolute;
+	display: block;
+	left: 0;
+	top: 25%;
 }
 
 /********************* POWER OF 3 *********************/
@@ -508,7 +508,6 @@ div#power-tab-cont {
 	width: 100%;
 	vertical-align: bottom;
 }
-
 
 /********************* BRAINRISE *********************/
 #brainrise-cont {
