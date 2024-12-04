@@ -21,7 +21,7 @@ document.addEventListener("DOMContentLoaded", function () {
 	gsap.from(".anim_tab_tab", {
 		scrollTrigger: {
 			trigger: "#power-tab-col-tab",
-			start: "top 50%",
+			start: "top 75%",
 			toggleActions: "play none none none",
 			endTrigger: "#power-tab-col-tab",
 			end: "bottom 0%",
