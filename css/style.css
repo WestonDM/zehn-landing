@@ -7,7 +7,7 @@ Description: This site was developed by KAL Design for WA Chump and Sons. Copyri
 Author: Chris Weston
 
 */
-
+@import url("temp.css");
 /**************************************************
 
 
@@ -232,7 +232,7 @@ body {
 }
 
 .cta {
-	padding: 0.5rem 4rem;
+	padding: 0.5rem 0rem;
 	display: flex;
 	align-items: center;
 	justify-content: space-between;
@@ -311,7 +311,7 @@ header {
 }
 
 header .header_cont {
-	max-width: 1500px;
+	max-width: 1600px;
 	margin: auto;
 }
 
@@ -510,6 +510,7 @@ div#power-tab-cont {
 }
 
 /********************* BRAINRISE *********************/
+
 #brainrise-cont {
 	padding-top: 4rem;
 	padding-bottom: 4rem;
@@ -519,6 +520,7 @@ div#power-tab-cont {
 	border-radius: 6rem;
 	overflow: hidden;
 }
+
 #brainrise {
 	position: relative;
 	display: flex;
@@ -548,8 +550,13 @@ div#power-tab-cont {
 	margin-bottom: 14rem;
 }
 
+#brainrise #brain-hl-cont span.para {
+	font-weight: normal;
+}
+
 #brainrise #brain-hl-cont p.para.right_text {
 	margin-top: -1.5rem;
+	font-weight: bold;
 }
 
 /*#brainrise #brain-img-cont {
@@ -583,6 +590,11 @@ div#power-tab-cont {
 	width: 100%;
 }
 
+#brain-grp .cta {
+	padding: 0.5rem 4rem;
+}
+
+
 /********************* VIDEO SECTION *********************/
 
 .vid_col {
@@ -606,6 +618,12 @@ div#power-tab-cont {
 
 .sub_vid .vid_text {
 	flex-basis: 40%;
+}
+
+.sub_vid .vid_text h4{
+	margin-top: 1em;
+	margin-bottom: 1em;	
+
 }
 
 #custom-vid.sub_vid .vid_text {
@@ -697,6 +715,10 @@ div#blue-pros {
 	flex-basis: content;
 }
 
+#companies-cont #companies-hl h2{
+	margin: 0;
+}
+
 #companies-cont #companies-list {
 	flex: 1;
 }
@@ -707,16 +729,20 @@ div#blue-pros {
 	align-items: center;
 	text-align: center;
 	flex-wrap: wrap;
+	margin: 0;
 }
+
 #companies-cont #companies-list ul li {
 	flex-basis: 33%;
 }
+
 #companies-cont #companies-list ul li:nth-child(2) {
 	border-left: solid;
 	border-right: solid;
 	border-width: 2px;
 	border-color: #000;
 }
+
 #companies-cont #companies-list ul li img {
 	text-align: center;
 	margin: auto;
@@ -761,17 +787,18 @@ footer {
 }
 
 footer .footer_cont {
-	max-width: 1500px;
-	margin: auto;
+	max-width: 1600px;
+	/*margin: auto;*/
 	text-align: center;
 	display: flex;
 	justify-content: center;
 	padding: 2rem 4rem;
+	position: relative;
 }
 
 footer .footer_cont img {
 	position: absolute;
-	right: 2%;
+	right: 4rem;
 }
 
 /********************* CONTACT MODAL *********************/
