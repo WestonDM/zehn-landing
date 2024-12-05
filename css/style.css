@@ -307,7 +307,7 @@ body {
 header {
 	background: rgb(255, 255, 255);
 	background: linear-gradient(0deg, rgba(255, 255, 255, 1) 0%, rgba(243, 233, 226, 1) 100%);
-	padding: 1rem;
+	padding: 4rem 4rem 0;
 }
 
 header .header_cont {
@@ -401,14 +401,51 @@ header nav a {
 
 }*/
 
-.list_circle {
+.list_circle_cont {
 	position: absolute;
 	width: 100%;
-	border: 4px solid #008578;
 	height: 6rem;
 	top: calc(50% - 3rem - 8px);
+	border-left: 4px solid rgba(0, 133, 120, 1);
+	border-right: 0px solid rgba(0, 133, 120, 1);
+	border-top: 4px solid rgba(0, 133, 120, 1);
+	border-bottom: 4px solid rgba(0, 133, 120, 1);
 	border-radius: 8rem 0 0 8rem;
 	z-index: 10;
+	overflow: visible;
+}
+.list_circle {
+	/*	position: absolute;
+	width: 100%;
+	border: 4px solid rgba(0, 133, 120, 1);
+	height: 100%;
+	top: 0;
+	left: 0;
+	right: 0;
+	bottom: 0;
+	border-radius: 8rem 0 0 8rem;
+	z-index: 10;*/
+	overflow: visible;
+}
+
+.list_circle_cont::before,
+.list_circle_cont::after {
+    content: "";
+    position: absolute;
+    left: 4rem;
+    right: 100%;
+    height: 4px;
+    width: 90%;
+    z-index: 100;
+    background: linear-gradient(90deg, rgba(0, 133, 120, 0) 0, rgba(0, 133, 120, 0) 4rem, rgba(0, 133, 120, 1) 10rem, rgba(0, 133, 120, 1) 90%, rgba(255, 255, 255, 1) 100%);
+}
+
+.list_circle_cont::before {
+	top: -4px;
+}
+
+.list_circle_cont::after {
+	bottom: -4px;
 }
 
 #header-slider .slick-slide {
@@ -433,7 +470,7 @@ header nav a {
 	overflow: hidden;
 	margin-top: 0em;
 	position: relative;
-	padding-top: 166px;
+	padding-top: 5rem;
 }
 
 #mountain-cont .mountain_range {
@@ -481,7 +518,12 @@ div#power-tab-cont {
 #power-HL-col {
 	flex-basis: calc(30% - 2rem);
 	margin-top: 8rem;
-	padding: 0 2rem 0 0;
+	padding: 4rem 2rem 4rem 0rem;
+}
+
+#power-HL-col h2 {
+	margin-top: 1rem;
+	margin-bottom: 1rem;
 }
 
 .tab_cols {
@@ -594,7 +636,6 @@ div#power-tab-cont {
 	padding: 0.5rem 4rem;
 }
 
-
 /********************* VIDEO SECTION *********************/
 
 .vid_col {
@@ -620,10 +661,9 @@ div#power-tab-cont {
 	flex-basis: 40%;
 }
 
-.sub_vid .vid_text h4{
+.sub_vid .vid_text h4 {
 	margin-top: 1em;
-	margin-bottom: 1em;	
-
+	margin-bottom: 1em;
 }
 
 #custom-vid.sub_vid .vid_text {
@@ -715,7 +755,7 @@ div#blue-pros {
 	flex-basis: content;
 }
 
-#companies-cont #companies-hl h2{
+#companies-cont #companies-hl h2 {
 	margin: 0;
 }
 
@@ -895,7 +935,7 @@ footer .footer_cont img {
 
 /********************* LARGE TABLET *********************/
 
-@media (max-width: 1024px) {
+@media (max-width: 1080px) {
 	h1,
 	.h1 {
 		font-size: 2.5rem;
@@ -988,7 +1028,7 @@ footer .footer_cont img {
 		border-radius: 2rem;
 	}
 	#brainrise {
-		padding: 4rem 2rem 6rem;
+		padding: 4rem 2rem 9rem;
 	}
 	#brainrise #brain-hl-cont {
 		flex-basis: calc(68% - 4rem);

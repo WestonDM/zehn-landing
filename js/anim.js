@@ -6,7 +6,7 @@ document.addEventListener("DOMContentLoaded", function () {
 	gsap.from(".anim_tab", {
 		scrollTrigger: {
 			trigger: "#power-tab-col-desk",
-			start: "top 20%",
+			start: "top 50%",
 			toggleActions: "play none none none",
 			endTrigger: "#brainrise-cont",
 			end: "top 20%",
@@ -18,6 +18,7 @@ document.addEventListener("DOMContentLoaded", function () {
 		duration: 1,
 		stagger: 0.5,
 	});
+	
 	gsap.from(".anim_tab_tab", {
 		scrollTrigger: {
 			trigger: "#power-tab-col-tab",
