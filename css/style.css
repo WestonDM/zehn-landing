@@ -238,6 +238,10 @@ body {
 	justify-content: space-between;
 }
 
+#bottom-cta .container {
+	padding: 2rem 4rem;
+}
+
 /******  BG Colors  ******/
 
 .tan_grad_bg {
@@ -493,7 +497,7 @@ header nav a {
 	height: 166px;
 }
 
-div#hiker-trig {
+#hiker-trig {
 	width: 1px;
 	height: 1px;
 	background-color: transparent;
@@ -505,7 +509,7 @@ div#hiker-trig {
 
 /********************* POWER OF 3 *********************/
 
-div#power-tab-cont {
+#power-tab-cont {
 	display: flex;
 	flex-wrap: wrap;
 	padding: 0 4rem;
@@ -682,12 +686,19 @@ div#power-tab-cont {
 	margin-bottom: 1em;
 }
 
-.sub_vid .vid_text .vid_icon{
-	margin-bottom: 1.5rem;
+.sub_vid .vid_text .vid_icon {
+	display: flex;
+	justify-content: left;
+	margin: 0 0 1.5rem;
 }
 
 #custom-vid.sub_vid .vid_text {
 	text-align: right;
+}
+
+#custom-vid.sub_vid .vid_text .vid_icon {
+	text-align: right;
+	justify-content: right;
 }
 
 video {
@@ -820,7 +831,7 @@ video {
 	padding: 0.5em;
 }
 */
-div#companies-list {
+#companies-list {
 	display: flex;
 	vertical-align: middle;
 	align-items: center;
@@ -828,11 +839,11 @@ div#companies-list {
 	justify-content: center;
 }
 
-div#companies-list .comp_img {
+#companies-list .comp_img {
 	flex-basis: 33%;
 }
 
-div#companies-list .comp_img img {
+#companies-list .comp_img img {
 	padding: 1rem 2rem;
 	width: 50%;
 	max-width: 190px;
@@ -881,7 +892,6 @@ div#companies-list .comp_img img {
 footer {
 	background: rgb(255, 255, 255);
 	background: linear-gradient(0deg, rgba(255, 255, 255, 1) 0%, rgba(243, 233, 226, 1) 100%);
-	padding: 1rem;
 	position: relative;
 }
 
@@ -897,7 +907,7 @@ footer .footer_cont {
 
 footer .footer_cont img {
 	position: absolute;
-	right: 4rem;
+	right: 2rem;
 }
 
 /********************* CONTACT MODAL *********************/
@@ -1128,7 +1138,7 @@ footer .footer_cont img {
 	#companies-cont #companies-list {
 		flex: auto;
 	}
-	#companies-cont #companies-list ul {
+	/*#companies-cont #companies-list ul {
 		padding-left: 0;
 	}
 	#companies-cont #companies-list ul li {
@@ -1136,6 +1146,11 @@ footer .footer_cont img {
 	}
 	#companies-cont #companies-list ul li img {
 		padding: 0 1rem;
+	}*/
+	#companies-list .comp_img img {
+		padding: 1rem 2rem;
+		text-align: left;
+		margin: 0 -2rem;
 	}
 
 	#client-slider img {
@@ -1224,9 +1239,13 @@ footer .footer_cont img {
 	}
 
 	.cta {
-		padding: 0.5rem 2rem 2.5rem;
+		padding: 0.5rem 2rem 0rem;
 		display: block;
 		text-align: center;
+	}
+
+	.cta h3 {
+		margin-top: 0;
 	}
 
 	.container {
@@ -1261,7 +1280,7 @@ footer .footer_cont img {
 		height: 86px;
 	}
 
-	div#power-tab-cont {
+	#power-tab-cont {
 		padding: 2rem 2rem 0;
 		margin-top: 0rem;
 		overflow: visible;
@@ -1305,6 +1324,10 @@ footer .footer_cont img {
 		margin: 0 0 1em;
 	}
 
+	#brainrise .para.right_text{
+		text-align: left !important;
+	}
+
 	.sub_vid .vid_col,
 	.rt_text_col .sub_vid .vid_col {
 		flex-basis: calc(100%);
@@ -1319,15 +1342,17 @@ footer .footer_cont img {
 	.sub_vid .vid_text img {
 		display: none;
 	}
-	.sub_vid .vid_text .btn {
+
+	.sub_vid .vid_col .btn {
 		text-align: center;
-		margin: auto;
+		margin: 2rem auto auto;
 		display: block;
 	}
 
 	.forpros_cont .pro_img {
 		flex-basis: 100%;
 	}
+
 	.forpros_cont .pro_img img {
 		width: auto;
 		max-width: calc(100% - 0rem);
@@ -1342,6 +1367,7 @@ footer .footer_cont img {
 		height: 100%;
 	}
 
+/*
 	#companies-cont #companies-list ul {
 		padding-left: 0;
 	}
@@ -1356,6 +1382,7 @@ footer .footer_cont img {
 	#companies-cont #companies-list ul li img {
 		padding: 0 0 4rem 0;
 	}
+*/
 
 	#client-slider .slick-slide .slide_cont {
 		display: block;

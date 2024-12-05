@@ -95,7 +95,7 @@ document.addEventListener("DOMContentLoaded", function () {
 			endTrigger: "#course-slider-cont",
 			end: "top 0%",
 			toggleActions: "play reverse play reverse",
-			markers: true,
+			markers: false,
 		},
 		y: 50,
 		opacity: 0,
