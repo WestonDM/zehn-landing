@@ -430,14 +430,14 @@ header nav a {
 
 .list_circle_cont::before,
 .list_circle_cont::after {
-    content: "";
-    position: absolute;
-    left: 4rem;
-    right: 100%;
-    height: 4px;
-    width: 90%;
-    z-index: 100;
-    background: linear-gradient(90deg, rgba(0, 133, 120, 0) 0, rgba(0, 133, 120, 0) 4rem, rgba(0, 133, 120, 1) 10rem, rgba(0, 133, 120, 1) 90%, rgba(255, 255, 255, 1) 100%);
+	content: "";
+	position: absolute;
+	left: 4rem;
+	right: 100%;
+	height: 4px;
+	width: 90%;
+	z-index: 100;
+	background: linear-gradient(90deg, rgba(0, 133, 120, 0) 0, rgba(0, 133, 120, 0) 4rem, rgba(0, 133, 120, 1) 10rem, rgba(0, 133, 120, 1) 90%, rgba(255, 255, 255, 1) 100%);
 }
 
 .list_circle_cont::before {
@@ -556,6 +556,9 @@ div#power-tab-cont {
 #brainrise-cont {
 	padding-top: 4rem;
 	padding-bottom: 4rem;
+	z-index: 1000;
+	position: relative;
+	background-color: #ffffff;
 }
 
 #brain-grp {
@@ -632,8 +635,21 @@ div#power-tab-cont {
 	width: 100%;
 }
 
+#brain-grp .cta_cont {
+	position: relative;
+	z-index: 100;
+}
+
 #brain-grp .cta {
-	padding: 0.5rem 4rem;
+	padding: 3.5rem 4rem;
+}
+
+#brain-grp .cta h3 {
+	margin: 0;
+}
+
+#brain-grp .cta div:first-child {
+	flex-basis: 75%;
 }
 
 /********************* VIDEO SECTION *********************/
@@ -662,8 +678,12 @@ div#power-tab-cont {
 }
 
 .sub_vid .vid_text h4 {
-	margin-top: 1em;
+	margin-top: 0em;
 	margin-bottom: 1em;
+}
+
+.sub_vid .vid_text .vid_icon{
+	margin-bottom: 1.5rem;
 }
 
 #custom-vid.sub_vid .vid_text {
@@ -690,21 +710,31 @@ video {
 
 /********************* PROS SECTION *********************/
 
-.forpros_cont .pro_img {
-	flex-basis: 33%;
+#blue-pros {
+	border-radius: 50px;
+	overflow: hidden;
 }
 
+#forpros-desk {
+	flex-wrap: wrap;
+}
+
+.forpros_cont .pro_img {
+	flex-basis: calc(33% - 4rem);
+	padding: 0 2rem;
+}
 .forpros_cont .pro_img:nth-child(2) {
 }
 
-.forpros_cont .pro_img img {
+/*.forpros_cont .pro_img img {
 	width: auto;
 	max-width: calc(100% - 2rem);
 	padding: 0 2rem;
 }
-div#blue-pros {
-	border-radius: 50px;
-	overflow: hidden;
+*/
+
+.forpros_cont .pro_img img {
+	max-width: 100%;
 }
 
 /********************* COURSE SLIDER *********************/
@@ -762,7 +792,8 @@ div#blue-pros {
 #companies-cont #companies-list {
 	flex: 1;
 }
-#companies-cont #companies-list ul {
+
+/*#companies-cont #companies-list ul {
 	display: flex;
 	list-style: none;
 	justify-content: space-between;
@@ -786,7 +817,35 @@ div#blue-pros {
 #companies-cont #companies-list ul li img {
 	text-align: center;
 	margin: auto;
-	padding: 0 0.5em;
+	padding: 0.5em;
+}
+*/
+div#companies-list {
+	display: flex;
+	vertical-align: middle;
+	align-items: center;
+	flex-wrap: wrap;
+	justify-content: center;
+}
+
+div#companies-list .comp_img {
+	flex-basis: 33%;
+}
+
+div#companies-list .comp_img img {
+	padding: 1rem 2rem;
+	width: 50%;
+	max-width: 190px;
+	text-align: center;
+	margin: auto;
+	display: block;
+}
+
+#companies-cont .comp_img:nth-child(2) img {
+	border-left: solid;
+	border-right: solid;
+	border-width: 2px;
+	border-color: #000;
 }
 
 /********************* TESTIMONIAL SECTION *********************/
@@ -1045,7 +1104,11 @@ footer .footer_cont img {
 		width: 40%;
 		position: absolute;
 		right: 1rem;
-		bottom: 16%;
+		bottom: 13%;
+	}
+
+	#brain-grp .cta {
+		padding: 2rem 4rem;
 	}
 
 	.sub_vid .vid_col {
@@ -1055,13 +1118,8 @@ footer .footer_cont img {
 		flex-basis: 50%;
 	}
 
-	.forpros_cont .pro_img {
-		flex-basis: 100%;
-	}
 	.forpros_cont .pro_img img {
-		width: auto;
-		max-width: calc(100% - 0rem);
-		padding: 1rem 0;
+		max-width: 100%;
 	}
 
 	#companies-cont #companies-hl {
@@ -1164,6 +1222,7 @@ footer .footer_cont img {
 	.btn {
 		font-size: 1rem;
 	}
+
 	.cta {
 		padding: 0.5rem 2rem 2.5rem;
 		display: block;
@@ -1227,7 +1286,8 @@ footer .footer_cont img {
 	}
 
 	#brainrise #brain-img-cont {
-		bottom: 7%;
+		bottom: 4%;
+		width: 50%;
 	}
 
 	#brainrise #brain-hl-cont {
@@ -1239,6 +1299,10 @@ footer .footer_cont img {
 		z-index: auto;
 		align-self: flex-start;
 		margin-bottom: 3rem;
+	}
+
+	#brain-grp .cta h3 {
+		margin: 0 0 1em;
 	}
 
 	.sub_vid .vid_col,
@@ -1260,6 +1324,16 @@ footer .footer_cont img {
 		margin: auto;
 		display: block;
 	}
+
+	.forpros_cont .pro_img {
+		flex-basis: 100%;
+	}
+	.forpros_cont .pro_img img {
+		width: auto;
+		max-width: calc(100% - 0rem);
+		padding: 1rem 0;
+	}
+
 	#custom-vid.sub_vid .vid_text {
 		text-align: left;
 	}

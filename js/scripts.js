@@ -53,15 +53,15 @@ $(document).ready(function () {
 	});
 
 	$("#header-slider").slick({
-		vertical: true, // Enables vertical scrolling
-		verticalSwiping: true, // Allows swiping up and down
+		vertical: true,
+		verticalSwiping: true,
 		speed: 500,
-		slidesToShow: 3, // Show one slide at a time
-		slidesToScroll: 1, // Scroll one slide at a time
-		dots: false, // Optional: Enable dots navigation
-		arrows: false, // Optional: Disable navigation arrows
-		autoplay: true, // Optional: Enable autoplay
-		autoplaySpeed: 4000, // Optional: Set autoplay speed (in milliseconds)
+		slidesToShow: 3,
+		slidesToScroll: 1,
+		dots: false,
+		arrows: false,
+		autoplay: true,
+		autoplaySpeed: 4000,
 		infinite: true,
 		responsive: [
 			{
