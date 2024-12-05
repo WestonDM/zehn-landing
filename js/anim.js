@@ -72,7 +72,7 @@ document.addEventListener("DOMContentLoaded", function () {
 	});
 
 	/******  BRAINRISE ANIM  ******/
-	
+
 	gsap.from("#brain-img", {
 		scrollTrigger: {
 			trigger: "#brain-img-cont",
