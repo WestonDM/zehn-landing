@@ -982,6 +982,7 @@ footer .footer_cont img {
 #contact .radio-group {
 	display: flex;
 	width: calc(100% - 2rem);
+	flex-wrap: wrap;
 	/*background-color: yellowgreen;*/
 }
 
@@ -1422,5 +1423,13 @@ footer .footer_cont img {
 	}
 	#contact textarea {
 		width: 100%;
+	}
+	#contact .radio-group {
+		justify-content: space-evenly;
+		width: auto;
+	}
+	#contact .radio-group label {
+		flex-basis: 33%;
+		text-align: center;
 	}
 }
