@@ -1,7 +1,7 @@
 document.addEventListener("DOMContentLoaded", function () {
 	gsap.registerPlugin(ScrollTrigger);
 
-	/******  HIKER ANIM  ******/
+	/******  HIKER ANIM  ****** /
 
 	gsap.from("#hiker", {
 		scrollTrigger: {
@@ -14,7 +14,7 @@ document.addEventListener("DOMContentLoaded", function () {
 		},
 		y: 100,
 		x: -20,
-		opacity: 1,
+		opacity: 1, 
 		scale: 0.85,
 		rotation: 0,
 		duration: 4,
