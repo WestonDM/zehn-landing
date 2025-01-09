@@ -10,7 +10,7 @@ Author: Chris Weston
 @import url("temp.css");
 /**************************************************
 
-
+ 
 General Page Rules
 
 
@@ -213,6 +213,13 @@ body {
 	font-weight: bold;
 	font-size: 1.5rem;
 	font-family: quicksand, sans-serif;
+}
+
+.disabled_btn {
+	background-color: #565656;
+	color: black;
+	pointer-events: none;
+	opacity: .25;
 }
 
 .blue_btn {
