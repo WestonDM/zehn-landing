@@ -670,7 +670,6 @@ header nav a {
 	position: relative;
 }
 
-.vid_col .vid_frame,
 .vid_col video {
 	box-shadow: 00px 00px 40px #00000020;
 }
